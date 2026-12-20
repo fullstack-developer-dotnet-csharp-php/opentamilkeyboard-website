@@ -204,7 +204,7 @@
     --shadow: 0 8px 28px rgba(15, 23, 42, 0.06);
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-x: hidden; }
   body {
     margin: 0;
     background: var(--bg);
@@ -212,9 +212,13 @@
     font-family: "Noto Sans Tamil", "Nirmala UI", "Inter", system-ui, sans-serif;
     line-height: 1.75;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: rgba(46, 191, 249, 0.2);
   }
+  section[id], .card[id] { scroll-margin-top: 76px; }
   code, pre, .mono {
     font-family: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+    overflow-wrap: anywhere;
   }
   a { color: var(--accent-dark); text-decoration: none; }
   a:hover { text-decoration: underline; }
@@ -239,9 +243,21 @@
     color: var(--accent); display: grid; place-items: center;
     font-size: 1.25rem; font-weight: 800;
   }
-  .nav-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.88rem; }
-  .nav-links a { color: #CBD5E1; font-weight: 500; }
+  .nav-links { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.88rem; align-items: center; }
+  .nav-links a { color: #CBD5E1; font-weight: 500; white-space: nowrap; }
   .nav-links a:hover { color: var(--accent); text-decoration: none; }
+  .nav-toggle {
+    display: none;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+    border-radius: 10px;
+    width: 42px; height: 42px;
+    font-size: 1.25rem;
+    cursor: pointer;
+    align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
 
   /* Hero */
   .hero {
@@ -360,7 +376,7 @@
   .callout.amber { border-left-color: var(--amber); background: var(--amber-soft); color: #78350F; }
 
   /* Modifier Matrix */
-  .table-wrap { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--border); background: #fff; box-shadow: var(--shadow); }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border-radius: var(--radius); border: 1px solid var(--border); background: #fff; box-shadow: var(--shadow); }
   table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
   th {
     background: var(--navy); color: #fff; text-align: left;
@@ -524,9 +540,79 @@
   footer a { color: var(--accent); }
 
   @media (max-width: 960px) {
-    .hero-inner, .grid-2, .grid-3, .grid-4, .telemetry, .flow { grid-template-columns: 1fr; }
+    .hero-inner, .grid-2, .grid-3, .telemetry, .flow { grid-template-columns: 1fr; }
+    .grid-4 { grid-template-columns: repeat(2, 1fr); }
     .compare-row { grid-template-columns: 1fr; }
+    .nav-toggle { display: inline-flex; }
+    .nav-inner { flex-wrap: wrap; padding: 10px 16px; }
+    .nav-links {
+      display: none;
+      width: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 4px;
+      padding: 10px 0 4px;
+      border-top: 1px solid rgba(255,255,255,0.12);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a {
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: rgba(255,255,255,0.04);
+      font-size: 0.94rem;
+    }
+    .nav-links a:active { background: rgba(46, 191, 249, 0.18); }
     .kbtn { width: 52px; height: 54px; }
+    .foot-inner > div { text-align: left !important; }
+  }
+
+  @media (max-width: 640px) {
+    .hero { padding: 40px 16px 36px; }
+    .hero h1 { font-size: 1.72rem; line-height: 1.32; }
+    .hero p { font-size: 0.96rem; margin-bottom: 20px; }
+    .hero-actions { flex-direction: column; }
+    .hero-actions .btn { width: 100%; justify-content: center; min-height: 46px; }
+    .hero-stats { padding: 14px; gap: 10px; }
+    .stat { padding: 12px 8px; }
+    .stat .num { font-size: 1.4rem; }
+    .stat .lbl { font-size: 0.74rem; line-height: 1.4; }
+    .wrap { padding: 32px 16px; }
+    .section-head { margin-bottom: 18px; }
+    .section-head h2 { font-size: 1.32rem; }
+    .section-head p { font-size: 0.92rem; }
+    .grid-4 { grid-template-columns: 1fr; }
+    .card, .compare-box, .sandbox { padding: 18px 16px; border-radius: 14px; }
+    .compare-row { gap: 10px; }
+    .word-pill { font-size: 1.12rem; }
+    .keycap { min-width: 26px; height: 28px; font-size: 0.78rem; padding: 0 6px; }
+    th, td { padding: 10px 12px; font-size: 0.85rem; }
+    .toolbar { flex-direction: column; align-items: stretch; }
+    .layout-select-wrap { width: 100%; }
+    .layout-select { width: 100%; min-width: 0; font-size: 0.92rem; min-height: 44px; }
+    .preset-bar { gap: 6px; }
+    .preset-btn { padding: 8px 11px; font-size: 0.8rem; min-height: 36px; }
+    .demo-output { font-size: 1.2rem; padding: 12px 14px; min-height: 92px; }
+    .kbd { gap: 5px; }
+    .kbd-row { gap: 4px; flex-wrap: nowrap; justify-content: center; }
+    .kbtn {
+      flex: 1 1 0;
+      width: auto;
+      max-width: 38px;
+      min-width: 0;
+      height: 48px;
+      padding: 2px 1px;
+      border-radius: 8px;
+      border-bottom-width: 3px;
+    }
+    .kbtn .en { font-size: 0.6rem; }
+    .kbtn .ta { font-size: 0.95rem; margin-top: 1px; }
+    .kbtn.special .ta { font-size: 0.66rem; line-height: 1.1; }
+    .legend { gap: 10px; font-size: 0.78rem; }
+    .faq-item { padding: 14px 16px; }
+    .faq-item summary { font-size: 0.94rem; }
+    #download-windows .btn { width: 100%; justify-content: center; min-height: 44px; }
+    footer { padding: 28px 16px; }
+    .foot-inner { flex-direction: column; align-items: flex-start; gap: 14px; font-size: 0.84rem; }
   }
 </style>
 </head>
@@ -538,7 +624,8 @@
       <div class="brand-badge" aria-hidden="true">த</div>
       <div>தமிழ் 26 &amp; Open Keyboard</div>
     </div>
-    <div class="nav-links">
+    <button type="button" class="nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" onclick="toggleNav()">☰</button>
+    <div class="nav-links" id="navLinks">
       <a href="#how-to-type">How to Type</a>
       <a href="#why">ஏன் தமிழ் 26?</a>
       <a href="#devs">Code &amp; HTML</a>
@@ -1231,6 +1318,25 @@ function copyPre(id, btn) {
   btn.textContent = 'Copied!';
   setTimeout(() => btn.textContent = old, 1400);
 }
+
+function toggleNav() {
+  const links = document.getElementById('navLinks');
+  const btn = document.getElementById('navToggle');
+  const open = links.classList.toggle('open');
+  btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  btn.textContent = open ? '✕' : '☰';
+}
+document.querySelectorAll('#navLinks a').forEach(a => {
+  a.addEventListener('click', () => {
+    const links = document.getElementById('navLinks');
+    const btn = document.getElementById('navToggle');
+    if (links.classList.contains('open')) {
+      links.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.textContent = '☰';
+    }
+  });
+});
 
 renderKeyboard();
 renderPresets();
