@@ -18,7 +18,7 @@ jobs:
       - name: Prepare static output
         run: |
           mkdir -p dist
-          cp index.html robots.txt sitemap.xml dist/
+          cp index.html robots.txt sitemap.xml llms.txt favicon.png og-image.png dist/
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
