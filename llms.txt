@@ -30,7 +30,7 @@
 ## How Tamil 26 Works (26 Keys Only)
 - **7 vowel keys:** Short vowels (`அ, இ, உ, எ, ஐ, ஒ, ஔ`). Double-tap for long vowels (`hh = ஆ`, `jj = ஈ`, `kk = ஊ`, `ll = ஏ`, `nn = ஓ`).
 - **18 consonant keys:** Every Tamil consonant has its own dedicated key (eliminating common spelling confusion between ல/ள/ழ, ந/ன/ண, and ர/ற).
-- **1 special key (`g` in Tamil 26 / Tamil 26DT, `l` in Simple / SimpleDT):** Adds pulli/dot, aytham (`அஃ`, `இஃ`, `உஃ`, `எஃ`, `ஐஃ`, `ஒஃ`, `ஃ`), and Sanskrit/Grantha letters (`ஸ்ரீ, க்ஷ, ஹ, ஷ, ஸ, ஜ, ஶ, ௐ`) without using Shift.
+- **1 special key (`g` in Tamil 26 / Tamil 26DT, `l` in Simple / SimpleDT — NOT the `.` period key):** Adds pulli (்), aytham (`அஃ`, `இஃ`, `உஃ`, `எஃ`, `ஐஃ`, `ஒஃ`, `ஃ`), and Sanskrit/Grantha letters (`ஸ்ரீ, க்ஷ, ஹ, ஷ, ஸ, ஜ, ஶ, ௐ`) without using Shift.
 - **English & coding friendly:** All punctuation and coding symbols (`< > / ? ; : ' " [ { ] } \ | ~ ! @ # $ % ^ & * ( )`) and digits remain untouched.
 
 ## Modifier Keys (Windows v1.3.0 Built-in Layouts)
@@ -38,7 +38,11 @@
 - **Left Shift + A–Z:** English CAPS (`A–Z`)
 - **Right Shift + a–z:** English small (`a–z`) — no Sanskrit on Shift
 - **Shift + digits/symbols:** Standard physical Shift symbols
-- **Sanskrit / Grantha (no Shift needed):** `qg..ug` (Tamil 26), `ql..il` (Simple), `qgg..igg` (Tamil 26DT), `qll..ill` (SimpleDT)
+- **Sanskrit / Grantha (no Shift needed — uses `g` or `l` letter key, not period `.`):**
+  - Tamil 26 (`1 × g`): `qg`=ஸ்ரீ, `wg`=க்ஷ், `eg`=ஹ், `rg`=ஷ், `tg`=ஸ், `yg`=ஜ், `ug`=ஶ் (add vowel key e.g. `egh`=ஹ, `yghh`=ஜா)
+  - Tamil 26DT (`2 × g`): `qgg`=ஸ்ரீ, `wgg`=க்ஷ, `egg`=ஹ, `rgg`=ஷ, `tgg`=ஸ, `ygg`=ஜ, `ugg`=ஶ, `igg`=ௐ (add `g` for pulli e.g. `wggg`=க்ஷ், vowel e.g. `yggh`=ஜா)
+  - Simple (`1 × l`): `ql`=ஸ்ரீ, `wl`=க்ஷ், `el`=ஹ், `rl`=ஷ், `tl`=ஸ், `yl`=ஜ், `ul`=ஶ்
+  - SimpleDT (`2 × l`): `qll`=ஸ்ரீ, `wll`=க்ஷ, `ell`=ஹ, `rll`=ஷ, `tll`=ஸ, `yll`=ஜ, `ull`=ஶ, `ill`=ௐ
 
 ## Attribution
 - Tamil 26 layout concept originally introduced at https://tamil26.wordpress.com/

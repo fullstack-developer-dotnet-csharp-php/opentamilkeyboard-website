@@ -367,6 +367,13 @@
     font-size: 0.78rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; margin-left: 4px;
   }
 
+  .rule-list { display: flex; flex-direction: column; gap: 6px; }
+  .rule-line { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; font-size: 0.9rem; line-height: 1.4; }
+  .rule-arrow { color: var(--muted); font-weight: 700; font-size: 0.85rem; }
+  .rule-out { font-weight: 800; color: var(--navy); font-size: 1rem; margin-right: 4px; }
+  .keycap.sm { min-width: 24px; height: 24px; padding: 0 6px; font-size: 0.78rem; border-bottom-width: 2px; border-radius: 6px; }
+  .keycap.gkey { background: var(--amber-soft); border-color: #FCD34D; color: #92400E; }
+
   /* Notice callout */
   .callout {
     margin-top: 20px; padding: 16px 20px; border-radius: 14px;
@@ -892,8 +899,13 @@
           </tr>
           <tr>
             <td><span class="tag amber-bg">சமஸ்கிருதம் / கிரந்தம்</span></td>
-            <td><strong>புள்ளி (Dot) அடித்தால்</strong></td>
-            <td>Tamil 26: <code>qg..ug</code> • DT: <code>qgg..igg</code></td>
+            <td><strong>சிறப்பு key <code>g</code> / <code>l</code></strong> (Shift தேவையில்லை)</td>
+            <td>
+              <div class="rule-list">
+                <div class="rule-line"><span class="keycap sm">q</span>+<span class="keycap sm gkey">g</span> … <span class="keycap sm">u</span>+<span class="keycap sm gkey">g</span> <span class="rule-arrow">→</span> Tamil 26</div>
+                <div class="rule-line"><span class="keycap sm">q</span>+<span class="keycap sm gkey">g</span>+<span class="keycap sm gkey">g</span> … <span class="keycap sm">i</span>+<span class="keycap sm gkey">g</span>+<span class="keycap sm gkey">g</span> <span class="rule-arrow">→</span> Tamil 26DT</div>
+              </div>
+            </td>
             <td>ஸ்ரீ, க்ஷ, ஹ, ஷ, ஸ, ஜ, ஶ, ௐ</td>
           </tr>
         </tbody>
@@ -971,49 +983,198 @@
   <section id="rules" class="wrap" style="padding-top:12px;">
     <div class="section-head">
       <div class="eyebrow">எளிய அட்டவணை</div>
-      <h2>Tamil 26 vs Tamil 26DT — என்ன வித்தியாசம்?</h2>
-      <p>ரெண்டுமே ஒரே 26 keys தான்; புள்ளி (<code>g</code>) வைக்கும் முறை மட்டுமே சின்ன வித்தியாசம்.</p>
+      <h2>Tamil 26 vs Tamil 26DT — உயிர் &amp; சமஸ்கிருதம் எழுதும் முறை</h2>
+      <p>ரெண்டுமே ஒரே 26 keys தான்! தமிழ் மற்றும் சமஸ்கிருத எழுத்துக்களுக்கு <strong><code>g</code> key</strong> (<code>Simple / SimpleDT</code>-இல் <strong><code>l</code> key</strong>) மட்டுமே பயன்படுத்தப்படுகிறது.</p>
     </div>
 
-    <div class="grid-2">
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>வகை</th>
-              <th>Tamil 26 (க் + அ = க)</th>
-              <th>Tamil 26DT (க + ் = க்)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>அ / ஆ / அஃ</td><td><code>h</code>=அ • <code>hh / hg</code>=ஆ</td><td><code>h</code>=அ • <code>hh</code>=ஆ • <code>hg</code>=அஃ</td></tr>
-            <tr><td>இ / ஈ / இஃ</td><td><code>j</code>=இ • <code>jj / jg</code>=ஈ</td><td><code>j</code>=இ • <code>jj</code>=ஈ • <code>jg</code>=இஃ</td></tr>
-            <tr><td>உ / ஊ / உஃ</td><td><code>k</code>=உ • <code>kk / kg</code>=ஊ</td><td><code>k</code>=உ • <code>kk</code>=ஊ • <code>kg</code>=உஃ</td></tr>
-            <tr><td>எ / ஏ / எஃ</td><td><code>l</code>=எ • <code>ll / lg</code>=ஏ</td><td><code>l</code>=எ • <code>ll</code>=ஏ • <code>lg</code>=எஃ</td></tr>
-            <tr><td>ஐ / ஒ / ஓ / ஔ</td><td><code>y</code>=ஐ • <code>n</code>=ஒ • <code>nn/ng</code>=ஓ • <code>m</code>=ஔ • <code>mg</code>=ஃ</td><td><code>y</code>=ஐ • <code>yg</code>=ஐஃ • <code>n</code>=ஒ • <code>nn</code>=ஓ • <code>ng</code>=ஒஃ • <code>mg</code>=ஃ</td></tr>
-            <tr><td>க / க் / கா</td><td><code>s</code>=க் • <code>sh</code>=க • <code>shh</code>=கா</td><td><code>s</code>=க • <code>sg</code>=க் • <code>sh</code>=கா</td></tr>
-          </tbody>
-        </table>
+    <div class="callout amber" style="margin-top:0;margin-bottom:20px;">
+      <strong>குழப்பம் வேண்டாம்:</strong> இங்கே <strong><code>.</code> (period / full stop) key கிடையாது!</strong>
+      தமிழில் மெய்/சமஸ்கிருதம் போட <strong><code>g</code> எழுத்து key</strong> (<code>Tamil 26</code>, <code>Tamil 26DT</code>) அல்லது
+      <strong><code>l</code> எழுத்து key</strong> (<code>Simple</code>, <code>SimpleDT</code>) பயன்படுத்த வேண்டும்.
+    </div>
+
+    <div class="table-wrap" style="margin-bottom:22px;">
+      <table>
+        <thead>
+          <tr>
+            <th>எழுத்து வகை</th>
+            <th>Tamil 26 (க் + அ = க)</th>
+            <th>Tamil 26DT (க + ் = க்)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>அ / ஆ / அஃ</strong></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">h</span><span class="rule-arrow">→</span><span class="rule-out">அ</span></div>
+              <div class="rule-line"><span class="keycap sm">h</span><span class="keycap sm">h</span> (அல்லது) <span class="keycap sm">h</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஆ</span></div>
+            </div></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">h</span><span class="rule-arrow">→</span><span class="rule-out">அ</span></div>
+              <div class="rule-line"><span class="keycap sm">h</span><span class="keycap sm">h</span><span class="rule-arrow">→</span><span class="rule-out">ஆ</span></div>
+              <div class="rule-line"><span class="keycap sm">h</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">அஃ</span></div>
+            </div></td>
+          </tr>
+          <tr>
+            <td><strong>இ / ஈ / இஃ</strong></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">j</span><span class="rule-arrow">→</span><span class="rule-out">இ</span></div>
+              <div class="rule-line"><span class="keycap sm">j</span><span class="keycap sm">j</span> (அல்லது) <span class="keycap sm">j</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஈ</span></div>
+            </div></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">j</span><span class="rule-arrow">→</span><span class="rule-out">இ</span></div>
+              <div class="rule-line"><span class="keycap sm">j</span><span class="keycap sm">j</span><span class="rule-arrow">→</span><span class="rule-out">ஈ</span></div>
+              <div class="rule-line"><span class="keycap sm">j</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">இஃ</span></div>
+            </div></td>
+          </tr>
+          <tr>
+            <td><strong>உ / ஊ / உஃ</strong></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">k</span><span class="rule-arrow">→</span><span class="rule-out">உ</span></div>
+              <div class="rule-line"><span class="keycap sm">k</span><span class="keycap sm">k</span> (அல்லது) <span class="keycap sm">k</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஊ</span></div>
+            </div></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">k</span><span class="rule-arrow">→</span><span class="rule-out">உ</span></div>
+              <div class="rule-line"><span class="keycap sm">k</span><span class="keycap sm">k</span><span class="rule-arrow">→</span><span class="rule-out">ஊ</span></div>
+              <div class="rule-line"><span class="keycap sm">k</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">உஃ</span></div>
+            </div></td>
+          </tr>
+          <tr>
+            <td><strong>எ / ஏ / எஃ</strong></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">l</span><span class="rule-arrow">→</span><span class="rule-out">எ</span></div>
+              <div class="rule-line"><span class="keycap sm">l</span><span class="keycap sm">l</span> (அல்லது) <span class="keycap sm">l</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஏ</span></div>
+            </div></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">l</span><span class="rule-arrow">→</span><span class="rule-out">எ</span></div>
+              <div class="rule-line"><span class="keycap sm">l</span><span class="keycap sm">l</span><span class="rule-arrow">→</span><span class="rule-out">ஏ</span></div>
+              <div class="rule-line"><span class="keycap sm">l</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">எஃ</span></div>
+            </div></td>
+          </tr>
+          <tr>
+            <td><strong>ஐ / ஒ / ஓ / ஔ / ஃ</strong></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">y</span><span class="rule-arrow">→</span><span class="rule-out">ஐ</span> &nbsp; <span class="keycap sm">n</span><span class="rule-arrow">→</span><span class="rule-out">ஒ</span></div>
+              <div class="rule-line"><span class="keycap sm">n</span><span class="keycap sm">n</span> (அல்லது) <span class="keycap sm">n</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஓ</span></div>
+              <div class="rule-line"><span class="keycap sm">m</span><span class="rule-arrow">→</span><span class="rule-out">ஔ</span> &nbsp; <span class="keycap sm">m</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஃ</span></div>
+            </div></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">y</span><span class="rule-arrow">→</span><span class="rule-out">ஐ</span> &nbsp; <span class="keycap sm">y</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஐஃ</span></div>
+              <div class="rule-line"><span class="keycap sm">n</span><span class="rule-arrow">→</span><span class="rule-out">ஒ</span> &nbsp; <span class="keycap sm">n</span><span class="keycap sm">n</span><span class="rule-arrow">→</span><span class="rule-out">ஓ</span> &nbsp; <span class="keycap sm">n</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஒஃ</span></div>
+              <div class="rule-line"><span class="keycap sm">m</span><span class="rule-arrow">→</span><span class="rule-out">ஔ</span> &nbsp; <span class="keycap sm">m</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">ஃ</span></div>
+            </div></td>
+          </tr>
+          <tr>
+            <td><strong>க / க் / கா</strong></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">s</span><span class="rule-arrow">→</span><span class="rule-out">க்</span></div>
+              <div class="rule-line"><span class="keycap sm">s</span><span class="keycap sm">h</span><span class="rule-arrow">→</span><span class="rule-out">க</span></div>
+              <div class="rule-line"><span class="keycap sm">s</span><span class="keycap sm">h</span><span class="keycap sm">h</span><span class="rule-arrow">→</span><span class="rule-out">கா</span></div>
+            </div></td>
+            <td><div class="rule-list">
+              <div class="rule-line"><span class="keycap sm">s</span><span class="rule-arrow">→</span><span class="rule-out">க</span></div>
+              <div class="rule-line"><span class="keycap sm">s</span><span class="keycap sm gkey">g</span><span class="rule-arrow">→</span><span class="rule-out">க்</span></div>
+              <div class="rule-line"><span class="keycap sm">s</span><span class="keycap sm">h</span><span class="rule-arrow">→</span><span class="rule-out">கா</span></div>
+            </div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" id="sanskrit-guide" style="margin-bottom:22px;">
+      <div class="eyebrow">சமஸ்கிருதம் &amp; கிரந்த எழுத்துக்கள் • Shift தேவையில்லை</div>
+      <h3 style="font-size:1.35rem;margin-bottom:8px;">ஸ்ரீ, க்ஷ, ஹ, ஷ, ஸ, ஜ, ஶ, ௐ — டைப் செய்வது எப்படி?</h3>
+      <p style="margin-bottom:14px;">
+        <strong>மிக எளிய விதி:</strong> மேலே உள்ள முதல் வரிசை keys (<code>q w e r t y u i</code>) உடன் <strong><code>g</code> key</strong> அழுத்தினால் போதும் — Shift key தேவையில்லை!
+      </p>
+      <div class="grid-2" style="margin-bottom:16px;">
+        <div class="callout" style="margin:0;">
+          <strong>Tamil 26 (மற்றும் Simple): ஒரு முறை <span class="keycap sm gkey">g</span> (அல்லது <span class="keycap sm gkey">l</span>)</strong><br>
+          இதில் எழுத்துக்கள் ஏற்கனவே புள்ளியுடன் (<code>ச், ப், ய்</code>) வருவதால், <strong>ஒரு முறை <code>g</code></strong> அழுத்தினாலே சமஸ்கிருத எழுத்து வந்துவிடும். (உதா: <code>e</code>+<code>g</code> = <strong>ஹ்</strong>, பிறகு <code>h</code> அழுத்தினால் <strong>ஹ</strong>).
+        </div>
+        <div class="callout amber" style="margin:0;">
+          <strong>Tamil 26DT (மற்றும் SimpleDT): ரெண்டு முறை <span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span> (அல்லது <span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span>)</strong><br>
+          இதில் <strong>ஒரு முறை <code>g</code></strong> தமிழ் புள்ளி (<code>்</code>) போடப் பயன்படுகிறது (<code>e</code>+<code>g</code> = <strong>ச்</strong>). அதனால் <strong>ரெண்டு முறை <code>g</code><code>g</code></strong> அழுத்தினால் சமஸ்கிருத எழுத்து வரும்! (உதா: <code>e</code>+<code>g</code>+<code>g</code> = <strong>ஹ</strong>).
+        </div>
       </div>
 
-      <div class="table-wrap">
+      <div class="table-wrap" style="box-shadow:none;">
         <table>
           <thead>
             <tr>
-              <th>சமஸ்கிருத / கிரந்த எழுத்து</th>
-              <th>Tamil 26</th>
-              <th>Tamil 26DT (இரட்டைப் புள்ளி)</th>
+              <th>எழுத்து</th>
+              <th>Tamil 26 (1 முறை <code>g</code>)</th>
+              <th>Tamil 26DT (2 முறை <code>g g</code>)</th>
+              <th>Simple (1 முறை <code>l</code>)</th>
+              <th>SimpleDT (2 முறை <code>l l</code>)</th>
+              <th>எடுத்துக்காட்டு (உயிர்மெய்)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td><strong>ஸ்ரீ</strong></td><td><code>q g</code></td><td><code>q g g</code></td></tr>
-            <tr><td><strong>க்ஷ் / க்ஷ</strong></td><td><code>w g</code></td><td><code>w g g</code></td></tr>
-            <tr><td><strong>ஹ் / ஹ</strong></td><td><code>e g</code></td><td><code>e g g</code></td></tr>
-            <tr><td><strong>ஷ் / ஷ</strong></td><td><code>r g</code></td><td><code>r g g</code></td></tr>
-            <tr><td><strong>ஸ் / ஸ</strong></td><td><code>t g</code></td><td><code>t g g</code></td></tr>
-            <tr><td><strong>ஜ் / ஜ</strong></td><td><code>y g</code></td><td><code>y g g</code></td></tr>
-            <tr><td><strong>ஶ் / ஶ</strong></td><td><code>u g</code></td><td><code>u g g</code></td></tr>
-            <tr><td><strong>ௐ (ஓம்)</strong></td><td>— (DT-இல் உள்ளது)</td><td><code>i g g</code></td></tr>
+            <tr>
+              <td><strong>ஸ்ரீ</strong></td>
+              <td><span class="keycap sm">q</span><span class="keycap sm gkey">g</span></td>
+              <td><span class="keycap sm">q</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span></td>
+              <td><span class="keycap sm">q</span><span class="keycap sm gkey">l</span></td>
+              <td><span class="keycap sm">q</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span></td>
+              <td>தனி எழுத்து (உயிர் சேர்க்க வேண்டாம்)</td>
+            </tr>
+            <tr>
+              <td><strong>க்ஷ</strong></td>
+              <td><span class="keycap sm">w</span><span class="keycap sm gkey">g</span> → க்ஷ்</td>
+              <td><span class="keycap sm">w</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span> → க்ஷ</td>
+              <td><span class="keycap sm">w</span><span class="keycap sm gkey">l</span> → க்ஷ்</td>
+              <td><span class="keycap sm">w</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span> → க்ஷ</td>
+              <td>T26: <code>wgh</code>→க்ஷ, <code>wghh</code>→க்ஷா<br>DT: <code>wggh</code>→க்ஷா, <code>wggg</code>→க்ஷ்</td>
+            </tr>
+            <tr>
+              <td><strong>ஹ</strong></td>
+              <td><span class="keycap sm">e</span><span class="keycap sm gkey">g</span> → ஹ்</td>
+              <td><span class="keycap sm">e</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span> → ஹ</td>
+              <td><span class="keycap sm">e</span><span class="keycap sm gkey">l</span> → ஹ்</td>
+              <td><span class="keycap sm">e</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span> → ஹ</td>
+              <td>T26: <code>egh</code>→ஹ, <code>eghh</code>→ஹா<br>DT: <code>eggh</code>→ஹா, <code>eggg</code>→ஹ்</td>
+            </tr>
+            <tr>
+              <td><strong>ஷ</strong></td>
+              <td><span class="keycap sm">r</span><span class="keycap sm gkey">g</span> → ஷ்</td>
+              <td><span class="keycap sm">r</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span> → ஷ</td>
+              <td><span class="keycap sm">r</span><span class="keycap sm gkey">l</span> → ஷ்</td>
+              <td><span class="keycap sm">r</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span> → ஷ</td>
+              <td>T26: <code>rgh</code>→ஷ<br>DT: <code>rggh</code>→ஷா</td>
+            </tr>
+            <tr>
+              <td><strong>ஸ</strong></td>
+              <td><span class="keycap sm">t</span><span class="keycap sm gkey">g</span> → ஸ்</td>
+              <td><span class="keycap sm">t</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span> → ஸ</td>
+              <td><span class="keycap sm">t</span><span class="keycap sm gkey">l</span> → ஸ்</td>
+              <td><span class="keycap sm">t</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span> → ஸ</td>
+              <td>T26: <code>tgh</code>→ஸ<br>DT: <code>tggj</code>→ஸி</td>
+            </tr>
+            <tr>
+              <td><strong>ஜ</strong></td>
+              <td><span class="keycap sm">y</span><span class="keycap sm gkey">g</span> → ஜ்</td>
+              <td><span class="keycap sm">y</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span> → ஜ</td>
+              <td><span class="keycap sm">y</span><span class="keycap sm gkey">l</span> → ஜ்</td>
+              <td><span class="keycap sm">y</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span> → ஜ</td>
+              <td>T26: <code>ygh</code>→ஜ, <code>yghh</code>→ஜா<br>DT: <code>yggh</code>→ஜா, <code>yggg</code>→ஜ்</td>
+            </tr>
+            <tr>
+              <td><strong>ஶ</strong></td>
+              <td><span class="keycap sm">u</span><span class="keycap sm gkey">g</span> → ஶ்</td>
+              <td><span class="keycap sm">u</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span> → ஶ</td>
+              <td><span class="keycap sm">u</span><span class="keycap sm gkey">l</span> → ஶ்</td>
+              <td><span class="keycap sm">u</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span> → ஶ</td>
+              <td>T26: <code>ugh</code>→ஶ<br>DT: <code>uggh</code>→ஶா</td>
+            </tr>
+            <tr>
+              <td><strong>ௐ (ஓம்)</strong></td>
+              <td>— (DT-இல் உள்ளது)</td>
+              <td><span class="keycap sm">i</span><span class="keycap sm gkey">g</span><span class="keycap sm gkey">g</span></td>
+              <td>— (DT-இல் உள்ளது)</td>
+              <td><span class="keycap sm">i</span><span class="keycap sm gkey">l</span><span class="keycap sm gkey">l</span></td>
+              <td>தனி சின்னம் (Om)</td>
+            </tr>
           </tbody>
         </table>
       </div>
