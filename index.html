@@ -617,7 +617,7 @@
     .legend { gap: 10px; font-size: 0.78rem; }
     .faq-item { padding: 14px 16px; }
     .faq-item summary { font-size: 0.94rem; }
-    #download-windows .btn { width: 100%; justify-content: center; min-height: 44px; }
+    #download-windows .btn, #xml-keymaps .btn { width: 100%; justify-content: center; min-height: 44px; }
     footer { padding: 28px 16px; }
     .foot-inner { flex-direction: column; align-items: flex-start; gap: 14px; font-size: 0.84rem; }
   }
@@ -638,6 +638,7 @@
       <a href="#devs">Code &amp; HTML</a>
       <a href="#sandbox">டைப் செய்து பார்க்க</a>
       <a href="#rules">விதிகள்</a>
+      <a href="#xml-keymaps">XML Keys</a>
       <a href="#faq">கேள்விகள்</a>
       <a href="https://play.google.com/store/apps/details?id=org.openkeyboard&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:700;">Play Store ↗</a>
       <a href="https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.0/OpenTamilKeyboard-Setup.exe" target="_blank" rel="noopener noreferrer" style="color:#E2E8F0;font-weight:600;">Windows (.exe) ↓</a>
@@ -1204,6 +1205,59 @@
     </div>
   </section>
 
+  <!-- Section 5.5: Desktop XML Keymaps (NHM Writer / Kaladi Tamil compatible) -->
+  <section id="xml-keymaps" class="wrap" style="padding-top:12px;">
+    <div class="section-head">
+      <div class="eyebrow">NHM Writer / Kaladi Tamil • Desktop XML Keys</div>
+      <h2>XML Keys for NHM / Kaladi Tamil (v1.1.0)</h2>
+      <p>
+        <strong>NHM Writer</strong>, <strong>Kaladi Tamil</strong> மற்றும் XML keymap support உள்ள பிற desktop செயலிகளில்
+        நேரடியாக Import செய்து பயன்படுத்த 4 <strong>Unicode</strong> XML கோப்புகள் தயாராக உள்ளன.
+        இவற்றில் <strong>Shift + A–Z = English CAPS</strong>, சமஸ்கிருத எழுத்துக்கள் <strong><code>g</code> / <code>l</code> key</strong> மூலம் Shift இல்லாமல்,
+        மற்றும் எல்லா coding symbols-உம் அப்படியே கிடைக்கும்.
+      </p>
+    </div>
+
+    <div class="card" style="margin-bottom:16px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;">
+      <div>
+        <h3 style="margin:0 0 4px;">4 XML கோப்புகளும் ஒரே ZIP-இல்</h3>
+        <p style="margin:0;">Tamil 26, Tamil 26DT, Simple, SimpleDT (Unicode) — <code>v1.1.0</code> • 20 KB • 100% Free</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a class="btn btn-primary" href="https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.1.0/Tamil-Desktop-Keymaps-v1.1.0.zip" target="_blank" rel="noopener noreferrer">Download All 4 XMLs (.zip) ↓</a>
+        <a class="btn" style="background:#EBF0F6;color:var(--navy);border:1px solid var(--border);" href="https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">GitHub Release ↗</a>
+      </div>
+    </div>
+
+    <div class="grid-4">
+      <div class="card">
+        <h3>Tamil 26</h3>
+        <p style="margin-bottom:12px;">க் + அ = க<br>சமஸ்கிருதம்: <code>q g</code> … <code>u g</code><br><code>47.0 KB</code> • Unicode</p>
+        <a class="btn" style="width:100%;justify-content:center;background:#141E2B;color:#fff;padding:10px 14px;font-size:0.86rem;" href="https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.1.0/Tamil_Unicode_Tamil26.xml" target="_blank" rel="noopener noreferrer">Tamil26.xml ↓</a>
+      </div>
+      <div class="card">
+        <h3>Tamil 26DT</h3>
+        <p style="margin-bottom:12px;">க + ் = க் (அஃ..ஒஃ)<br>சமஸ்கிருதம்: <code>q g g</code> … <code>i g g</code><br><code>45.2 KB</code> • Unicode</p>
+        <a class="btn" style="width:100%;justify-content:center;background:#141E2B;color:#fff;padding:10px 14px;font-size:0.86rem;" href="https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.1.0/Tamil_Unicode_Tamil26DT.xml" target="_blank" rel="noopener noreferrer">Tamil26DT.xml ↓</a>
+      </div>
+      <div class="card">
+        <h3>Simple</h3>
+        <p style="margin-bottom:12px;">க் + அ = க<br>சமஸ்கிருதம்: <code>q l</code> … <code>u l</code><br><code>80.7 KB</code> • Unicode</p>
+        <a class="btn" style="width:100%;justify-content:center;background:#141E2B;color:#fff;padding:10px 14px;font-size:0.86rem;" href="https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.1.0/Tamil_Unicode_Simple.xml" target="_blank" rel="noopener noreferrer">Simple.xml ↓</a>
+      </div>
+      <div class="card">
+        <h3>SimpleDT</h3>
+        <p style="margin-bottom:12px;">க + ் = க் (அஃ..ஒஃ)<br>சமஸ்கிருதம்: <code>q l l</code> … <code>i l l</code><br><code>45.2 KB</code> • Unicode</p>
+        <a class="btn" style="width:100%;justify-content:center;background:#141E2B;color:#fff;padding:10px 14px;font-size:0.86rem;" href="https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.1.0/Tamil_Unicode_SimpleDT.xml" target="_blank" rel="noopener noreferrer">SimpleDT.xml ↓</a>
+      </div>
+    </div>
+
+    <div class="callout">
+      <strong>Import செய்யும் முறை:</strong> XML கோப்பைப் பதிவிறக்கி → உங்கள் NHM Writer / Kaladi Tamil செயலியின் <strong>Settings → Keymaps → Import XML</strong>-இல் தேர்ந்தெடுத்து, ஒரு Hotkey ஒதுக்கி உடனே பயன்படுத்தலாம்.
+      (<strong>Open Tamil Keyboard for Windows</strong>-இல் இந்த 4 Unicode layouts-உம் 4 TACE-16 layouts-உம் உள்ளேயே built-in-ஆக இருப்பதால் தனியாக Import செய்ய வேண்டியதில்லை!)
+    </div>
+  </section>
+
   <!-- Section 6: FAQ (matches FAQPage JSON-LD schema) -->
   <section id="faq" class="wrap" style="padding-top:12px;">
     <div class="section-head">
@@ -1247,7 +1301,7 @@
     </div>
     <div style="text-align:right;">
       <span>மூலக் கருத்து: <a href="https://tamil26.wordpress.com/" target="_blank" rel="noopener">tamil26.wordpress.com</a></span><br>
-      <span>Android: <a href="https://play.google.com/store/apps/details?id=org.openkeyboard&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Google Play Store</a> &nbsp;•&nbsp; Windows: <a href="https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.0/OpenTamilKeyboard-Setup.exe" target="_blank" rel="noopener noreferrer">Installer (.exe)</a> • <a href="https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.0/OpenTamilKeyboard.exe" target="_blank" rel="noopener noreferrer">Portable (.exe)</a> • <a href="https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/windows-v1.3.0" target="_blank" rel="noopener noreferrer">Release v1.3.0</a> • <a href="/llms.txt">llms.txt</a></span>
+      <span>Android: <a href="https://play.google.com/store/apps/details?id=org.openkeyboard&amp;pcampaignid=web_share" target="_blank" rel="noopener noreferrer">Google Play Store</a> &nbsp;•&nbsp; Windows: <a href="https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.0/OpenTamilKeyboard-Setup.exe" target="_blank" rel="noopener noreferrer">Installer (.exe)</a> • <a href="https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.0/OpenTamilKeyboard.exe" target="_blank" rel="noopener noreferrer">Portable (.exe)</a> • <a href="#xml-keymaps">NHM / Kaladi XML Keys</a> • <a href="/llms.txt">llms.txt</a></span>
     </div>
   </div>
 </footer>

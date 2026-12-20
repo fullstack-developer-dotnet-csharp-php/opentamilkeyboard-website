@@ -24,6 +24,8 @@
 - **Windows 10/11 Installer (.exe, 98.7 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.0/OpenTamilKeyboard-Setup.exe
 - **Windows 10/11 Portable (.exe, 49.4 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.0/OpenTamilKeyboard.exe
 - **Windows Release Notes (v1.3.0):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/windows-v1.3.0
+- **Desktop XML Keys for NHM Writer / Kaladi Tamil (v1.1.0 ZIP):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.1.0/Tamil-Desktop-Keymaps-v1.1.0.zip
+- **Desktop XML Keys Repository:** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps
 - **Source Code (GitHub):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard
 - **Privacy Policy:** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/blob/main/PRIVACY_POLICY.md
 
