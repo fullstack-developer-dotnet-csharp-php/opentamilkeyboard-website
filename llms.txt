@@ -29,7 +29,7 @@
 - **Desktop XML Keys for NHM Writer / Kaladi Tamil (v1.2.0 ZIP, 21.1 KB):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.2.0/Tamil-Desktop-Keymaps-v1.2.0.zip
 - **Desktop XML Keys Repository:** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps
 - **Source Code (GitHub):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard
-- **Privacy Policy:** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/blob/main/PRIVACY_POLICY.md
+- **Privacy Policy:** https://opentamilkeyboard.com/privacy-policy/ (mirror: https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/blob/main/PRIVACY_POLICY.md)
 
 ## How Tamil 26 Works (26 Keys Only)
 - **7 vowel keys:** Short vowels (`அ, இ, உ, எ, ஐ, ஒ, ஔ`). Double-tap for long vowels (`hh = ஆ`, `jj = ஈ`, `kk = ஊ`, `ll = ஏ`, `nn = ஓ`).
