@@ -13,7 +13,7 @@
 - **Publisher:** Kavin Tech Services (https://kavintechservices.com/) — Proprietor & CTO: Siva Subramaniyam
 - **Cost:** Free (₹0 / $0), MIT License (open source)
 - **Privacy:** 100% offline; zero ads, zero telemetry, zero keystroke logging, zero license checks
-- **Supported Platforms:** Windows 10 & Windows 11 (x64, v1.3.1), Android (Google Play Store), iOS (source available)
+- **Supported Platforms:** Windows 10 & Windows 11 (x64, v1.3.1), Android (Google Play Store), iOS (v1.0.0-beta unsigned `.ipa` for Sideloadly / AltStore testing — use at your own risk)
 - **Built-in Windows Layouts (10):** Tamil 26, Tamil 26DT, Simple, SimpleDT, Tamil 99, English, plus 4 TACE-16 equivalents (Tamil26, Tamil26DT, Simple, SimpleDT)
 - **Encodings:** Unicode (recommended for web, Office, WhatsApp, email) and TACE-16 (DTP/publishing)
 - **Auto-start:** Optional and unchecked by default in the installer
@@ -24,6 +24,8 @@
 - **Windows 10/11 Installer (.exe, 98.7 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.1/OpenTamilKeyboard-Setup.exe
 - **Windows 10/11 Portable (.exe, 49.4 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.1/OpenTamilKeyboard.exe
 - **Windows Release Notes (v1.3.1):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/windows-v1.3.1
+- **iOS Beta Testing (.ipa, 602 KB — Unsigned, Sideload via Sideloadly/AltStore at your own risk):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/ios-v1.0.0-beta/OpenKeyboard-iOS-Unsigned.ipa
+- **iOS Beta Release Notes & Sideload Guide:** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/ios-v1.0.0-beta
 - **Desktop XML Keys for NHM Writer / Kaladi Tamil (v1.2.0 ZIP, 21.1 KB):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.2.0/Tamil-Desktop-Keymaps-v1.2.0.zip
 - **Desktop XML Keys Repository:** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps
 - **Source Code (GitHub):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard
