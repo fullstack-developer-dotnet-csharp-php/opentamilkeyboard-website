@@ -26,7 +26,8 @@
 - **Windows Release Notes (v1.3.2):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/windows-v1.3.2
 - **iOS Beta Testing (.ipa, 602 KB — Unsigned, Sideload via Sideloadly/AltStore at your own risk):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/ios-v1.0.0-beta/OpenKeyboard-iOS-Unsigned.ipa
 - **iOS Beta Release Notes & Sideload Guide:** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/ios-v1.0.0-beta
-- **Desktop XML Keys for NHM Writer / Kaladi Tamil (v1.2.0 ZIP, 21.1 KB):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.2.0/Tamil-Desktop-Keymaps-v1.2.0.zip
+- **Desktop XML Keys for NHM Writer / Kaladi Tamil (v1.3.0 ZIP — All 8 Unicode + TACE-16, 41.5 KB):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.3.0/Tamil-Desktop-Keymaps-v1.3.0.zip
+- **Desktop TACE-16 XML Keys Only (v1.3.0 ZIP, 20.5 KB):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.3.0/Tamil-TACE-Keymaps-v1.3.0.zip
 - **Desktop XML Keys Repository:** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps
 - **Source Code (GitHub):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard
 - **Privacy Policy:** https://opentamilkeyboard.com/privacy-policy/ (mirror: https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/blob/main/PRIVACY_POLICY.md)
