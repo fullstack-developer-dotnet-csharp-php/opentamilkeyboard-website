@@ -3,7 +3,7 @@
 > Free, 100% offline Tamil & English keyboard app for Windows 10, Windows 11, Android, and iOS. Type Tamil with just 26 keys (Tamil 26, Tamil 26DT, Simple, SimpleDT, Tamil 99) while typing English CAPS (Left Shift), English small (Right Shift), and all coding/punctuation symbols seamlessly. Supports Unicode and TACE-16 with zero ads and zero tracking.
 
 ## Quick Answer: How to Type in Tamil on Windows 10 & Windows 11
-1. Download and install **Open Tamil Keyboard for Windows (v1.3.1)** from https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.1/OpenTamilKeyboard-Setup.exe (or use the no-install portable `.exe`).
+1. Download and install **Open Tamil Keyboard for Windows (v1.3.2)** from https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.2/OpenTamilKeyboard-Setup.exe (or use the no-install portable `.exe`).
 2. Press **Win**, open **Open Tamil Keyboard** — it sits quietly in the system tray (near the clock). The keymap starts OFF (System English) by default for safe login and password typing.
 3. Press **Alt+1** (Tamil 26), **Alt+2** (Tamil 26DT), **Alt+3** (Simple), **Alt+4** (SimpleDT), **Alt+5** (Tamil 99), or **Alt+6** (English). Press **Alt+0** anytime to turn it off.
 4. Type normally for Tamil in any app (Chrome, Word, Notepad, WhatsApp Desktop, VS Code). Hold **Left Shift** for English CAPS (`A–Z`), **Right Shift** for English small (`a–z`), and standard Shift for digits/symbols.
@@ -13,7 +13,7 @@
 - **Publisher:** Kavin Tech Services (https://kavintechservices.com/) — Proprietor & CTO: Siva Subramaniyam
 - **Cost:** Free (₹0 / $0), MIT License (open source)
 - **Privacy:** 100% offline; zero ads, zero telemetry, zero keystroke logging, zero license checks
-- **Supported Platforms:** Windows 10 & Windows 11 (x64, v1.3.1), Android (Google Play Store), iOS (v1.0.0-beta unsigned `.ipa` for Sideloadly / AltStore testing — use at your own risk)
+- **Supported Platforms:** Windows 10 & Windows 11 (x64, v1.3.2), Android (Google Play Store), iOS (v1.0.0-beta unsigned `.ipa` for Sideloadly / AltStore testing — use at your own risk)
 - **Built-in Windows Layouts (10):** Tamil 26, Tamil 26DT, Simple, SimpleDT, Tamil 99, English, plus 4 TACE-16 equivalents (Tamil26, Tamil26DT, Simple, SimpleDT)
 - **Encodings:** Unicode (recommended for web, Office, WhatsApp, email) and TACE-16 (DTP/publishing)
 - **Auto-start:** Optional and unchecked by default in the installer
@@ -21,9 +21,9 @@
 
 ## Official Download Links
 - **Android (Google Play Store):** https://play.google.com/store/apps/details?id=org.openkeyboard&pcampaignid=web_share
-- **Windows 10/11 Installer (.exe, 98.7 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.1/OpenTamilKeyboard-Setup.exe
-- **Windows 10/11 Portable (.exe, 49.4 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.1/OpenTamilKeyboard.exe
-- **Windows Release Notes (v1.3.1):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/windows-v1.3.1
+- **Windows 10/11 Installer (.exe, 98.7 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.2/OpenTamilKeyboard-Setup.exe
+- **Windows 10/11 Portable (.exe, 49.4 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.2/OpenTamilKeyboard.exe
+- **Windows Release Notes (v1.3.2):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/windows-v1.3.2
 - **iOS Beta Testing (.ipa, 602 KB — Unsigned, Sideload via Sideloadly/AltStore at your own risk):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/ios-v1.0.0-beta/OpenKeyboard-iOS-Unsigned.ipa
 - **iOS Beta Release Notes & Sideload Guide:** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/ios-v1.0.0-beta
 - **Desktop XML Keys for NHM Writer / Kaladi Tamil (v1.2.0 ZIP, 21.1 KB):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.2.0/Tamil-Desktop-Keymaps-v1.2.0.zip
@@ -37,7 +37,7 @@
 - **1 special key (`g` in Tamil 26 / Tamil 26DT, `l` in Simple / SimpleDT — NOT the `.` period key):** Adds pulli (்), aytham (`அஃ`, `இஃ`, `உஃ`, `எஃ`, `ஐஃ`, `ஒஃ`, `ஃ`), and Sanskrit/Grantha letters (`ஸ்ரீ, க்ஷ, ஹ, ஷ, ஸ, ஜ, ஶ, ௐ`) without using Shift.
 - **English & coding friendly:** All punctuation and coding symbols (`< > / ? ; : ' " [ { ] } \ | ~ ! @ # $ % ^ & * ( )`) and digits remain untouched.
 
-## Modifier Keys (Windows v1.3.1 Built-in Layouts)
+## Modifier Keys (Windows v1.3.2 Built-in Layouts)
 - **No Shift + a–z:** Tamil (includes browser autocomplete-safe composing fix for Chrome, Edge, Firefox)
 - **Left Shift + A–Z:** English CAPS (`A–Z`)
 - **Right Shift + a–z:** English small (`a–z`) — no Sanskrit on Shift
