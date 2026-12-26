@@ -1,5 +1,5 @@
 const TARGET_URL =
-  "https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.2/OpenTamilKeyboard-Setup.exe";
+  "https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.3/OpenTamilKeyboard-Setup.exe";
 
 export async function onRequest(context) {
   const method = context.request.method.toUpperCase();
