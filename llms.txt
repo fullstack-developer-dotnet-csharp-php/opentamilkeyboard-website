@@ -3,7 +3,7 @@
 > Free, 100% offline Tamil & English keyboard app for Windows 10, Windows 11, Android, and iOS. Type Tamil with just 26 keys (Tamil 26, Tamil 26DT, Simple, SimpleDT, Tamil 99) while typing English CAPS (Left Shift), English small (Right Shift), and all coding/punctuation symbols seamlessly. Supports Unicode and TACE-16 with zero ads and zero tracking.
 
 ## Quick Answer: How to Type in Tamil on Windows 10 & Windows 11
-1. Download and install **Open Tamil Keyboard for Windows (v1.3.3)** from https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.3/OpenTamilKeyboard-Setup.exe (or use the no-install portable `.exe`).
+1. Install **Open Tamil Keyboard** from the **Microsoft Store (Recommended)**: https://apps.microsoft.com/detail/9PKWWFCKG90X (Store ID: `9PKWWFCKG90X`, Store protocol link: `ms-windows-store://pdp/?productid=9PKWWFCKG90X`). Or download the standalone **Windows Installer (v1.3.3)** from https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.3/OpenTamilKeyboard-Setup.exe / no-install portable `.exe`.
 2. Press **Win**, open **Open Tamil Keyboard** — it sits quietly in the system tray (near the clock). The keymap starts OFF (System English) by default for safe login and password typing.
 3. Press **Alt+1** (Tamil 26), **Alt+2** (Tamil 26DT), **Alt+3** (Simple), **Alt+4** (SimpleDT), **Alt+5** (Tamil 99), or **Alt+6** (English). Press **Alt+0** anytime to turn it off.
 4. Type normally for Tamil in any app (Chrome, Word, Notepad, WhatsApp Desktop, VS Code). Hold **Left Shift** for English CAPS (`A–Z`), **Right Shift** for English small (`a–z`), and standard Shift for digits/symbols.
@@ -20,8 +20,9 @@
 - **Support Email:** support@opentamilkeyboard.com
 
 ## Official Download Links
+- **Windows 10/11 — Microsoft Store (Recommended, Store ID `9PKWWFCKG90X`):** https://apps.microsoft.com/detail/9PKWWFCKG90X (Store App Link: `ms-windows-store://pdp/?productid=9PKWWFCKG90X`)
 - **Android (Google Play Store):** https://play.google.com/store/apps/details?id=org.openkeyboard&pcampaignid=web_share
-- **Windows 10/11 Installer (.exe, 98.9 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.3/OpenTamilKeyboard-Setup.exe
+- **Windows 10/11 Standalone Installer (.exe, 98.9 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.3/OpenTamilKeyboard-Setup.exe
 - **Windows 10/11 Portable (.exe, 49.4 MB):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/windows-v1.3.3/OpenTamilKeyboard.exe
 - **Windows Release Notes (v1.3.3):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/tag/windows-v1.3.3
 - **iOS Beta Testing (.ipa, 602 KB — Unsigned, Sideload via Sideloadly/AltStore at your own risk):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/releases/download/ios-v1.0.0-beta/OpenKeyboard-iOS-Unsigned.ipa
