@@ -31,6 +31,7 @@
 - **Desktop TACE-16 XML Keys Only (v1.3.0 ZIP, 20.5 KB):** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps/releases/download/v1.3.0/Tamil-TACE-Keymaps-v1.3.0.zip
 - **Desktop XML Keys Repository:** https://github.com/fullstack-developer-dotnet-csharp-php/tamil-desktop-keymaps
 - **Source Code (GitHub):** https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard
+- **Complete Video Tutorial (YouTube, 13:33):** https://youtu.be/GVDy9mdvJ_0
 - **Privacy Policy:** https://opentamilkeyboard.com/privacy-policy/ (mirror: https://github.com/fullstack-developer-dotnet-csharp-php/open-keyboard/blob/main/PRIVACY_POLICY.md)
 
 ## How Tamil 26 Works (26 Keys Only)
